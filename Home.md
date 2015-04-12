@@ -9,4 +9,5 @@ Media Converter is a simple and easy to use media converter and media transcodin
 By performing the tedious job of setting parameters such as bitrate, video quality, audio quality, framerate, audio/video codecs etc. this app makes media conversion an easy and simple process, so that you can spend more time selecting media for your phone/tablet, not converting them.
 
 This app features a simple UI, where you just have to Select the source media and specify the output file format.
+
 ![](http://i.imgur.com/5EM4WOt.png)
